@@ -1,0 +1,23 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --color-bg: #fafbfc;
+  --color-surface: #ffffff;
+  --color-primary: #0f766e;
+  --color-text: #111827;
+  --color-muted: #6b7280;
+}
+
+.dark {
+  --color-bg: #0f172a;
+  --color-surface: #1e293b;
+  --color-primary: #2dd4bf;
+  --color-text: #f1f5f9;
+  --color-muted: #94a3b8;
+}
+
+body {
+  font-family: 'Inter', system-ui, -apple-system, sans-serif;
+}
